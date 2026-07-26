@@ -1,0 +1,6 @@
+deepeval
+ranx
+scikit-learn
+openai
+jinja2
+pytest
