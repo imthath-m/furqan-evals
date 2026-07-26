@@ -582,3 +582,14 @@ def compute_language_summary(
         "summary": summary,
         "by_language": by_lang,
     }
+
+
+def evaluate_retrieval(
+    qrels: QRelInput, run: RunInput, k: int = 10, force_fallback: bool = False
+) -> EvaluationResult:
+    """
+    Convenience function to evaluate retrieval predictions against qrels.
+    """
+    evaluator = IRMetricEvaluator(qrels, k=k, force_fallback=force_fallback)
+    return evaluator.evaluate(run)
+

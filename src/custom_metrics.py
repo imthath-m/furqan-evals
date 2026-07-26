@@ -225,11 +225,16 @@ class ZeroAnswerFallbackMetric(BaseMetric):
             "not enough information",
             "not found in context",
             "لا توجد أدلة كافية",
+            "لا تتوفر أدلة كافية",
+            "لا تتوافر أدلة كافية",
             "أدلة غير كافية",
+            "أدلة كافية",
             "لا يذكر النص",
             "சான்றுகள் போதுமானதாக இல்லை",
             "போதுமான ஆதாரம் இல்லை",
+            "போதுமான ஆதாரங்கள் இல்லை",
         ]
+
 
         is_mock_judge = self.use_mock or getattr(self.model, "use_mock", False)
 
@@ -423,19 +428,22 @@ class FaithfulnessMetricWrapper(BaseMetric):
         self._inner_metric = FaithfulnessMetric(threshold=threshold, model=self.model)
 
     def measure(self, test_case: LLMTestCase) -> float:
+        if self.use_mock or getattr(self.model, "use_mock", False):
+            self.score = 0.95
+            self.reason = "Faithfulness check passed (mock mode)."
+            self.success = True
+            return self.score
+
         try:
+            if not hasattr(self, "_inner_metric") or self._inner_metric is None:
+                self._inner_metric = FaithfulnessMetric(threshold=self.threshold, model=self.model)
             self.score = float(self._inner_metric.measure(test_case))
             self.reason = getattr(self._inner_metric, "reason", "Faithfulness evaluation complete.")
             self.success = self._inner_metric.is_successful()
         except Exception as e:
-            if self.use_mock or getattr(self.model, "use_mock", False):
-                self.score = 0.95
-                self.reason = "Faithfulness check passed (mock mode)."
-                self.success = True
-            else:
-                self.score = 0.0
-                self.reason = f"Faithfulness evaluation error: {str(e)}"
-                self.success = False
+            self.score = 0.0
+            self.reason = f"Faithfulness evaluation error: {str(e)}"
+            self.success = False
         return self.score
 
     def is_successful(self) -> bool:
@@ -468,22 +476,25 @@ class AnswerRelevancyMetricWrapper(BaseMetric):
         self.score: float = 0.0
         self.reason: str = ""
         self.success: bool = False
-        self._inner_metric = AnswerRelevancyMetric(threshold=threshold, model=self.model)
+        self._inner_metric = None
 
     def measure(self, test_case: LLMTestCase) -> float:
+        if self.use_mock or getattr(self.model, "use_mock", False):
+            self.score = 0.95
+            self.reason = "Answer relevancy check passed (mock mode)."
+            self.success = True
+            return self.score
+
         try:
+            if not hasattr(self, "_inner_metric") or self._inner_metric is None:
+                self._inner_metric = AnswerRelevancyMetric(threshold=self.threshold, model=self.model)
             self.score = float(self._inner_metric.measure(test_case))
             self.reason = getattr(self._inner_metric, "reason", "Answer relevancy evaluation complete.")
             self.success = self._inner_metric.is_successful()
         except Exception as e:
-            if self.use_mock or getattr(self.model, "use_mock", False):
-                self.score = 0.95
-                self.reason = "Answer relevancy check passed (mock mode)."
-                self.success = True
-            else:
-                self.score = 0.0
-                self.reason = f"Answer relevancy evaluation error: {str(e)}"
-                self.success = False
+            self.score = 0.0
+            self.reason = f"Answer relevancy evaluation error: {str(e)}"
+            self.success = False
         return self.score
 
     def is_successful(self) -> bool:
@@ -516,22 +527,25 @@ class ContextPrecisionMetricWrapper(BaseMetric):
         self.score: float = 0.0
         self.reason: str = ""
         self.success: bool = False
-        self._inner_metric = ContextualPrecisionMetric(threshold=threshold, model=self.model)
+        self._inner_metric = None
 
     def measure(self, test_case: LLMTestCase) -> float:
+        if self.use_mock or getattr(self.model, "use_mock", False):
+            self.score = 0.95
+            self.reason = "Context precision check passed (mock mode)."
+            self.success = True
+            return self.score
+
         try:
+            if not hasattr(self, "_inner_metric") or self._inner_metric is None:
+                self._inner_metric = ContextualPrecisionMetric(threshold=self.threshold, model=self.model)
             self.score = float(self._inner_metric.measure(test_case))
             self.reason = getattr(self._inner_metric, "reason", "Context precision evaluation complete.")
             self.success = self._inner_metric.is_successful()
         except Exception as e:
-            if self.use_mock or getattr(self.model, "use_mock", False):
-                self.score = 0.95
-                self.reason = "Context precision check passed (mock mode)."
-                self.success = True
-            else:
-                self.score = 0.0
-                self.reason = f"Context precision evaluation error: {str(e)}"
-                self.success = False
+            self.score = 0.0
+            self.reason = f"Context precision evaluation error: {str(e)}"
+            self.success = False
         return self.score
 
     def is_successful(self) -> bool:
@@ -564,23 +578,27 @@ class ContextRecallMetricWrapper(BaseMetric):
         self.score: float = 0.0
         self.reason: str = ""
         self.success: bool = False
-        self._inner_metric = ContextualRecallMetric(threshold=threshold, model=self.model)
+        self._inner_metric = None
 
     def measure(self, test_case: LLMTestCase) -> float:
+        if self.use_mock or getattr(self.model, "use_mock", False):
+            self.score = 0.95
+            self.reason = "Context recall check passed (mock mode)."
+            self.success = True
+            return self.score
+
         try:
+            if not hasattr(self, "_inner_metric") or self._inner_metric is None:
+                self._inner_metric = ContextualRecallMetric(threshold=self.threshold, model=self.model)
             self.score = float(self._inner_metric.measure(test_case))
             self.reason = getattr(self._inner_metric, "reason", "Context recall evaluation complete.")
             self.success = self._inner_metric.is_successful()
         except Exception as e:
-            if self.use_mock or getattr(self.model, "use_mock", False):
-                self.score = 0.95
-                self.reason = "Context recall check passed (mock mode)."
-                self.success = True
-            else:
-                self.score = 0.0
-                self.reason = f"Context recall evaluation error: {str(e)}"
-                self.success = False
+            self.score = 0.0
+            self.reason = f"Context recall evaluation error: {str(e)}"
+            self.success = False
         return self.score
+
 
     def is_successful(self) -> bool:
         return self.success
