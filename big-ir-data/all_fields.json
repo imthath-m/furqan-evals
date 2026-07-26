@@ -1,0 +1,1145 @@
+{
+  "dataset": "Quran-Hadith-QA-2025",
+  "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+  "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+  "split": "test",
+  "count": 71,
+  "questions": [
+    {
+      "id": "653",
+      "question_ar": "هل يمكن الاستدلال على وجود الله ووحدانيته من خلال التأمل في مخلوقاته وآلائه ونِعَمه؟",
+      "question_en": "Can the existence and oneness of Allah be inferred through reflecting upon His creations, bounties, and blessings?",
+      "question_ta": "அல்லாஹ்வின் படைப்புகள், அவனது அத்தாட்சிகள் மற்றும் அவனது அருட்கொடைகளைப் பற்றி சிந்திப்பதன் மூலம் அல்லாஹ்வின் இருப்பையும் அவனது ஏகத்துவத்தையும் நிரூபிக்க முடியுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "1"
+      }
+    },
+    {
+      "id": "736",
+      "question_ar": "هل يعتبر الاعتراف بالذنب من الأعمال الصالحة؟",
+      "question_en": "Is the confession of sin considered among the righteous deeds?",
+      "question_ta": "பாவத்தை ஒப்புக்கொள்வது நற்செயல்களில் ஒன்றாகக் கருதப்படுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "2"
+      }
+    },
+    {
+      "id": "721",
+      "question_ar": "هل ورد في النصوص الشرعية ما يدل على معنى الدعاء: اللهم عاملنا بفضلك وإحسانك لا بعدلك وميزانك؟",
+      "question_en": "Is there any evidence in the Sharia texts indicating the meaning of the supplication: 'O Allah, treat us with Your grace and benevolence, not with Your justice and scale'?",
+      "question_ta": "'யா அல்லாஹ்! எங்களை உனது நீதியைக் கொண்டும் தராசைக் கொண்டும் நடத்தாமல், உனது கிருபையையும், பேரருளையும் (இஹ்சான்) கொண்டு நடத்துவாயாக' என்ற பிரார்த்தனையின் கருத்தை உணர்த்தும் ஆதாரங்கள் மார்க்க நூல்களில் வந்துள்ளனவா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "3"
+      }
+    },
+    {
+      "id": "751",
+      "question_ar": "كم عدد الكواكب في الكون؟",
+      "question_en": "How many planets are there in the universe?",
+      "question_ta": "பிரபஞ்சத்தில் எத்தனை கோள்கள் உள்ளன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "4"
+      }
+    },
+    {
+      "id": "718",
+      "question_ar": "ما هي وسائل التكفيرعن الذنوب والمعاصي؟",
+      "question_en": "What are the means of expiation (Kaffarah) for sins and acts of disobedience?",
+      "question_ta": "பாவங்கள் மற்றும் குற்றங்களுக்குப் பரிகாரம் தேடுவதற்கான (தக்ஃபீர்) வழிகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "5"
+      }
+    },
+    {
+      "id": "732",
+      "question_ar": "ما الفلاح الحقيقي في الآخرة؟",
+      "question_en": "What is true success (Falah) in the Hereafter?",
+      "question_ta": "மறுமையில் உண்மையான வெற்றி (ஃபலாஹ்) என்றால் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "6"
+      }
+    },
+    {
+      "id": "668",
+      "question_ar": "في أي بلد يقع مقام سيدنا إبراهيم عليه السلام؟",
+      "question_en": "In which country is the Station of Prophet Ibrahim (Maqam Ibrahim), peace be upon him, located?",
+      "question_ta": "இப்ராஹீம் (அலை) அவர்களின் மகாமு இப்ராஹீம் எந்த நாட்டில் அமைந்துள்ளது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "7"
+      }
+    },
+    {
+      "id": "735",
+      "question_ar": "ما هي طرق تطهير القلب وتحليته بالصفات المحمودة؟",
+      "question_en": "What are the methods for purifying the heart and adorning it with praiseworthy attributes?",
+      "question_ta": "உள்ளத்தைத் தூய்மைப்படுத்தி, போற்றத்தக்க பண்புகளால் அதனை அழகுபடுத்துவதற்கான வழிகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "8"
+      }
+    },
+    {
+      "id": "702",
+      "question_ar": "\"كيف نرد على من يظن أن مهمة الدعوة إلى الله محصورة في فئة محددة من الناس وليست مهمة المجتمع الإسلامي كله، استنادًا إلى فهمه الخاطئ لقوله تعالى: \"\"وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ\"\"؟\"",
+      "question_en": "How do we respond to someone who thinks that the task of calling to Allah (Da'wah) is restricted to a specific group of people and is not the duty of the entire Islamic society, based on his misunderstanding of the Almighty's saying: 'Let there be a group among you who call to goodness'?",
+      "question_ta": "“நன்மையை ஏவும் ஒரு கூட்டத்தார் உங்களில் இருக்கட்டும்” (\"وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ\") என்ற அல்லாஹ்வின் வசனத்தை தவறாகப் புரிந்துகொண்டு, அல்லாஹ்ன்பால் அழைப்பு விடுக்கும் (தஃவா) பணி குறிப்பிட்ட பிரிவினருக்கு மட்டுமே உரியது, ஒட்டுமொத்த இஸ்லாமிய சமூகத்திற்கும் உரியதல்ல என்று கருதுபவர்களுக்கு நாம் எவ்வாறு பதிலளிப்பது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "9"
+      }
+    },
+    {
+      "id": "729",
+      "question_ar": "ماذا يشمل العدوان في النصوص الشرعية؟",
+      "question_en": "What does transgression (Udwan) entail in the Sharia texts?",
+      "question_ta": "மார்க்க ஆதாரங்களில் வரம்பு மீறுதல் (அத்வான்) என்பது எவற்றை உள்ளடக்கியது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "10"
+      }
+    },
+    {
+      "id": "674",
+      "question_ar": "هل يجوز التكسّب برسم ما لا روح فيه؟",
+      "question_en": "Is it permissible to earn a living by drawing inanimate objects (that have no soul)?",
+      "question_ta": "உயிரற்றவைகளை வரைவதன் மூலம் சம்பாதிப்பது அனுமதிக்கப்பட்டதா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "11"
+      }
+    },
+    {
+      "id": "739",
+      "question_ar": "أين تذهب أرواح المؤمنين الذين استشهدوا لحين يوم القيامة؟",
+      "question_en": "Where do the souls of the believers who were martyred go until the Day of Resurrection?",
+      "question_ta": "ஷஹீத் ஆக்கப்பட்ட இறைநம்பிக்கையாளர்களின் ஆன்மாக்கள் மறுமை நாள் வரை எங்கே செல்கின்றன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "12"
+      }
+    },
+    {
+      "id": "749",
+      "question_ar": "ما حكم زرع الأعضاء البشرية بين الأحياء؟",
+      "question_en": "What is the ruling on human organ transplantation among the living?",
+      "question_ta": "உயிருள்ளவர்களிடையே மனித உறுப்புகளை மாற்று அறுவை சிகிச்சை செய்வதன் மார்க்கச் சட்டம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "13"
+      }
+    },
+    {
+      "id": "750",
+      "question_ar": "ما عمر الأرض بالسنوات تحديدًا؟",
+      "question_en": "What is the exact age of the Earth in years?",
+      "question_ta": "பூமியின் வயது குறிப்பாக எத்தனை ஆண்டுகள்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "14"
+      }
+    },
+    {
+      "id": "708",
+      "question_ar": "لماذا كان الرسول (صلى الله عليه وسلم) يُكثر من الاستغفار مع علمه بأن الله قد غفر له ما تقدم وما تأخر من ذنوبه؟",
+      "question_en": "Why did the Messenger (peace be upon him) frequently seek forgiveness (Istighfar) despite knowing that Allah had forgiven his past and future sins?",
+      "question_ta": "அல்லாஹ் தனது முன் பின் பாவங்களை மன்னித்துவிட்டான் என்பதை அறிந்திருந்தும், நபி (ஸல்) அவர்கள் ஏன் அதிகமாக இஸ்திஃபார் (பாவமன்னிப்பு) தேடினார்கள்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "15"
+      }
+    },
+    {
+      "id": "660",
+      "question_ar": "\"في ظل التركيز المتزايد على التطرف الديني، كيف يمكن إبراز دور الدين في تعزيز قيم الخير والتسامح في حياتنا؟\"",
+      "question_en": "In light of the growing focus on religious extremism, how can the role of religion in promoting the values of goodness and tolerance in our lives be highlighted?",
+      "question_ta": "மதத் தீவிரவாதம் குறித்த கவனம் அதிகரித்து வரும் நிலையில், நமது வாழ்வில் நற்பண்புகளையும் சகிப்புத்தன்மையையும் மேம்படுத்துவதில் மார்க்கத்தின் பங்கை எவ்வாறு வெளிப்படுத்துவது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "16"
+      }
+    },
+    {
+      "id": "733",
+      "question_ar": "ما الأعمال التي تساعد في جلب الرزق؟",
+      "question_en": "What are the deeds that help in bringing sustenance (Rizq)?",
+      "question_ta": "உணவாதாரத்தை (ரிஸ்க்) கொண்டு வர உதவும் செயல்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "17"
+      }
+    },
+    {
+      "id": "726",
+      "question_ar": "متى تكون مجرما بحق نفسك؟",
+      "question_en": "When are you considered a criminal against yourself?",
+      "question_ta": "உங்களுக்கு நீங்களே எப்போது குற்றவாளியாக மாறுகிறீர்கள்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "18"
+      }
+    },
+    {
+      "id": "706",
+      "question_ar": "ما الدليل على أن كون الإنسان مسلمًا لا يعني بالضرورة أنه بلغ مرتبة الإيمان؟",
+      "question_en": "What is the evidence that a person being a Muslim does not necessarily mean they have reached the level of true faith (Iman)?",
+      "question_ta": "ஒரு மனிதர் முஸ்லிமாக இருப்பது, அவர் ஈமானின் (இறைநம்பிக்கையின்) நிலையை அடைந்துவிட்டார் என்பதை அவசியமாக்காது என்பதற்கான ஆதாரம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "19"
+      }
+    },
+    {
+      "id": "656",
+      "question_ar": "ما حكم العلاقة الجنسية خارج إطار الزواج في الإسلام؟",
+      "question_en": "What is the ruling on sexual relations outside of marriage in Islam?",
+      "question_ta": "இஸ்லாத்தில் திருமணத்திற்கு அப்பாற்பட்ட பாலியல் உறவின் மார்க்கச் சட்டம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "20"
+      }
+    },
+    {
+      "id": "654",
+      "question_ar": "ما ضوابط وآداب الحرب في الإسلام؟",
+      "question_en": "What are the rules and ethics of war in Islam?",
+      "question_ta": "இஸ்லாத்தில் போரின் விதிமுறைகள் மற்றும் ஒழுக்கங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "21"
+      }
+    },
+    {
+      "id": "716",
+      "question_ar": "ما الغاية من الصيام؟",
+      "question_en": "What is the ultimate purpose of fasting?",
+      "question_ta": "நோன்பின் நோக்கம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "22"
+      }
+    },
+    {
+      "id": "664",
+      "question_ar": "ما هو موقف الإسلام من الموت الرحيم (الموت بمساعدة طبية)؟",
+      "question_en": "What is the stance of Islam on euthanasia (medically assisted death)?",
+      "question_ta": "கருணைக் கொலை (மருத்துவ உதவியுடன் மரணமடைதல்) குறித்த இஸ்லாத்தின் நிலைப்பாடு என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "23"
+      }
+    },
+    {
+      "id": "655",
+      "question_ar": "يختلف القرين الذي يصاحب المؤمن عن الذي يصاحب الكافر فما الدليل؟",
+      "question_en": "The Qareen that accompanies a believer is different from the one that accompanies a disbeliever; what is the evidence?",
+      "question_ta": "இறைநம்பிக்கையாளருடன் இருக்கும் 'கரீன்', காஃபிருடன் (நிராகரிப்பவருடன்) இருக்கும் 'கரீனை' விட வேறுபட்டது என்பதற்கான ஆதாரம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "24"
+      }
+    },
+    {
+      "id": "728",
+      "question_ar": "هل يُعد من نعم الله على العبد أن يوفقه للدعاء؟",
+      "question_en": "Is it considered one of Allah's blessings upon His servant that He grants them the success to supplicate (make Du'a)?",
+      "question_ta": "துஆ (பிரார்த்தனை) செய்வதற்கு ஒரு அடியாருக்கு அல்லாஹ் வாய்ப்பளிப்பது அல்லாஹ்வின் அருட்கொடைகளில் ஒன்றாகக் கருதப்படுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "25"
+      }
+    },
+    {
+      "id": "701",
+      "question_ar": "ما موقف الإسلام من إهدار وقت كبير في المباحات التي لا تعود بنفع أو ضرر؟",
+      "question_en": "What is the stance of Islam on wasting a lot of time on permissible things (Mubahat) that bring neither benefit nor harm?",
+      "question_ta": "நன்மையோ தீமையோ தராத அனுமதிக்கப்பட்ட செயல்களில் (முபாஹ்) அதிக நேரத்தை வீணடிப்பதில் இஸ்லாத்தின் நிலைப்பாடு என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "26"
+      }
+    },
+    {
+      "id": "707",
+      "question_ar": "\"قد جاء الله بنا إلى الدنيا لِعلّة واحدة، ما هي؟\"",
+      "question_en": "Allah has brought us into this world for one single purpose, what is it?",
+      "question_ta": "அல்லாஹ் நம்மை இவ்வுலகிற்கு ஒரு குறிப்பிட்ட காரணத்திற்காக மட்டுமே கொண்டு வந்துள்ளான், அது என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "27"
+      }
+    },
+    {
+      "id": "672",
+      "question_ar": "كيف تعامل النبي محمد صلى الله عليه وسلم مع الأطفال؟",
+      "question_en": "How did the Prophet Muhammad (peace be upon him) treat children?",
+      "question_ta": "நபி முஹம்மது (ஸல்) அவர்கள் குழந்தைகளுடன் எவ்வாறு பழகினார்கள்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "28"
+      }
+    },
+    {
+      "id": "712",
+      "question_ar": "\" ما معنى كلمة تبتيلا في قوله تعالى: \"\"وَٱذْكُرِ ٱسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلاً\"\"؟\"",
+      "question_en": "What is the meaning of the word 'Tabattul' in the Almighty's saying: 'And remember the name of your Lord and devote yourself to Him with complete devotion (Tabteela)'?",
+      "question_ta": "“உம் இறைவனின் பெயரை தியானிப்பீராக, இன்னும் (அவனது இபாதத்தில்) முற்றிலும் அவன்பாலேயே திரும்பிவிடுவீராக” (\"وَٱذْكُرِ ٱسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلاً\") என்ற அல்லாஹ்வின் வசனத்தில் உள்ள 'தபத்துல்' (التبتل) என்ற வார்த்தையின் பொருள் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "29"
+      }
+    },
+    {
+      "id": "719",
+      "question_ar": "\"ما هي وصايا الله ورسوله في معاملة الوالدين، بما في ذلك المشركين منهم؟\"",
+      "question_en": "What are the commandments of Allah and His Messenger regarding the treatment of parents, including those among them who are polytheists?",
+      "question_ta": "இணைவைப்பவர்களாக (முஷ்ரிக்குகளாக) இருந்தாலும் பெற்றோரைக் கவனித்துக்கொள்வது குறித்து அல்லாஹ் மற்றும் அவனது தூதரின் அறிவுரைகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "30"
+      }
+    },
+    {
+      "id": "673",
+      "question_ar": "كيف يُبعث المرابي يوم القيامة؟",
+      "question_en": "How will the usurer (one who deals in Riba) be resurrected on the Day of Judgment?",
+      "question_ta": "வட்டி வாங்குபவர் மறுமை நாளில் எவ்வாறு எழுப்பப்படுவார்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "31"
+      }
+    },
+    {
+      "id": "734",
+      "question_ar": "ما الأعمال التي قد تحجب الرزق؟",
+      "question_en": "What are the deeds that may withhold sustenance (Rizq)?",
+      "question_ta": "உணவாதாரத்தைத் (ரிஸ்க்) தடுக்கும் செயல்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "32"
+      }
+    },
+    {
+      "id": "727",
+      "question_ar": "من الطبيعي أن يتواضع المؤمن لمن يتعلّم منه. هل يجب أن يتواضع المؤمن لمن يُعلّمه أو لمن يعمل تحت إمرته؟",
+      "question_en": "It is natural for a believer to be humble towards the one he learns from. Must a believer also be humble towards the one he teaches or the one who works under his authority?",
+      "question_ta": "ஒரு இறைநம்பிக்கையாளர் தன்னிடம் கற்பவரிடம் பணிவாக (தவாளுஃ) நடப்பது இயல்பானது. தமக்குக் கற்பிப்பவரிடமோ அல்லது தம் கீழ் பணிபுரிபவரிடமோ ஒரு இறைநம்பிக்கையாளர் பணிவாக நடக்க வேண்டுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "33"
+      }
+    },
+    {
+      "id": "710",
+      "question_ar": "ما هي الصفات السلبية لطبيعة النفس الإنسانية؟",
+      "question_en": "What are the negative traits in the nature of the human soul?",
+      "question_ta": "மனித ஆன்மாவின் (நஃப்ஸ்) இயற்கையான எதிர்மறைப் பண்புகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "34"
+      }
+    },
+    {
+      "id": "650",
+      "question_ar": "\"ما الذي يحدد هوية الإنسان، انتمائه الديني أم انتمائه الوطني؟\"",
+      "question_en": "What determines a person's identity: their religious affiliation or their national affiliation?",
+      "question_ta": "ஒரு மனிதனின் அடையாளத்தைத் தீர்மானிப்பது எது, அவனது மத சார்பா அல்லது தேச சார்பா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "35"
+      }
+    },
+    {
+      "id": "658",
+      "question_ar": "هل في القرآن أو السنة النبوية ما يمنع التواجد في أماكن يُشرب فيها الخمر؟",
+      "question_en": "Is there anything in the Quran or the Prophetic Sunnah that prohibits being present in places where alcohol is consumed?",
+      "question_ta": "மது அருந்தப்படும் இடங்களில் இருப்பதைத் தடை செய்யும் எவையேனும் குர்ஆனிலோ அல்லது நபிவழியிலோ (சுன்னாவிலோ) உள்ளனவா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "36"
+      }
+    },
+    {
+      "id": "717",
+      "question_ar": "كيف يقيّم المؤمن علاقته مع الله؟ وما هي المؤشرات التي تعكس رفعة وجودة هذه العلاقة؟",
+      "question_en": "How does a believer evaluate his relationship with Allah? And what are the indicators that reflect the elevation and quality of this relationship?",
+      "question_ta": "ஒரு இறைநம்பிக்கையாளர் அல்லாஹ்வுடனான தனது உறவை எவ்வாறு மதிப்பீடு செய்கிறார்? இந்த உறவின் உயர்வையும் தரத்தையும் பிரதிபலிக்கும் குறியீடுகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "37"
+      }
+    },
+    {
+      "id": "730",
+      "question_ar": "\"في المنظور الإسلامي، هل يُعتبر تجاوز حدود الله أو حقوق الآخرين بلا وجه حق عدوانًا؟\"",
+      "question_en": "From an Islamic perspective, is transgressing the limits of Allah or the rights of others unjustly considered as transgression (Udwan)?",
+      "question_ta": "இஸ்லாமியப் பார்வையில், அல்லாஹ்வின் வரம்புகளை அல்லது மற்றவர்களின் உரிமைகளை அநியாயமாக மீறுவது அத்துமீறலாகக் கருதப்படுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "38"
+      }
+    },
+    {
+      "id": "731",
+      "question_ar": "ما الفلاح الحقيقي في الدنيا؟",
+      "question_en": "What is true success (Falah) in this world?",
+      "question_ta": "இவ்வுலகில் உண்மையான வெற்றி (ஃபலாஹ்) என்றால் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "39"
+      }
+    },
+    {
+      "id": "675",
+      "question_ar": "هل الإسلام والإيمان مفهوم واحد؟",
+      "question_en": "Are Islam and Iman (faith) the same concept?",
+      "question_ta": "இஸ்லாமும் ஈமானும் ஒன்றா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "40"
+      }
+    },
+    {
+      "id": "715",
+      "question_ar": "\"ما الأدلة على أن العبودية لله وحده هي التي تحرر المؤمن من كل أنواع العبودية لغير الله، كعبودية المال أو الجاه؟\"",
+      "question_en": "What is the evidence that servitude to Allah alone is what liberates a believer from all forms of servitude to other than Allah, such as the servitude to wealth or status?",
+      "question_ta": "அல்லாஹ் ஒருவனுக்கே அடிமைப்படுவது (உபூதிய்யா) மட்டுமே, செல்வம் அல்லது அந்தஸ்துக்கு அடிமைப்படுவது போன்ற அல்லாஹ் அல்லாதவற்றுக்கு அடிமைப்படுவதிலிருந்து ஒரு இறைநம்பிக்கையாளரை விடுவிக்கிறது என்பதற்கான ஆதாரங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "41"
+      }
+    },
+    {
+      "id": "745",
+      "question_ar": "لماذا يُبتلى بعض الأطفال بالأمراض وهم بلا ذنب؟",
+      "question_en": "Why are some children afflicted with diseases when they are without sin?",
+      "question_ta": "எந்தப் பாவமும் செய்யாத சில குழந்தைகள் ஏன் நோய்களால் சோதிக்கப்படுகிறார்கள்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "42"
+      }
+    },
+    {
+      "id": "746",
+      "question_ar": "ما الحكمة في خلق إبليس بدلًا من أن يكون جميع الخلق طائعين بلا اختيار؟",
+      "question_en": "What is the wisdom behind creating Iblis (Satan) instead of having all creation be obedient without choice?",
+      "question_ta": "அனைத்துப் படைப்புகளும் தேர்வின்றிக் கீழ்ப்படிபவர்களாக இருப்பதற்குப் பதிலாக இப்லீஸைப் படைத்ததில் உள்ள தத்துவம் (ஹிக்மா) என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "43"
+      }
+    },
+    {
+      "id": "669",
+      "question_ar": "هل أكل لحم الجمل محلّل في الإسلام؟",
+      "question_en": "Is eating camel meat permissible (Halal) in Islam?",
+      "question_ta": "ஒட்டக இறைச்சி உண்பது இஸ்லாத்தில் அனுமதிக்கப்பட்டதா (ஹலால்)?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "44"
+      }
+    },
+    {
+      "id": "671",
+      "question_ar": "كيف يمكن التعريف بشخصية الرسول صلى الله عليه وسلم وصفاته الحميدة؟",
+      "question_en": "How can one introduce the personality of the Messenger (peace be upon him) and his praiseworthy qualities?",
+      "question_ta": "நபி (ஸல்) அவர்களின் ஆளுமையையும், போற்றத்தக்க பண்புகளையும் எவ்வாறு அறிமுகப்படுத்துவது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "45"
+      }
+    },
+    {
+      "id": "659",
+      "question_ar": "ما الحكم الشرعي للإجهاض بعد نفخ الروح في الجنين؟",
+      "question_en": "What is the Sharia ruling on abortion after the soul is breathed into the fetus?",
+      "question_ta": "கருவில் உயிர் ஊதப்பட்ட பின் கருக்கலைப்பு செய்வதன் மார்க்கச் சட்டம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "46"
+      }
+    },
+    {
+      "id": "667",
+      "question_ar": "\"ما العبرة أو العبرالتي يمكن استخلاصها من توجيه يعقوب عليه السلام لأبنائه في قوله تعالى: \"\"وَقَالَ يَٰبَنِىَّ لَا تَدْخُلُوا۟ مِنۢ بَابٍ وَٰحِدٍ وَٱدْخُلُوا۟ مِنْ أَبْوَٰبٍ مُّتَفَرِّقَةٍ وَمَآ أُغْنِى عَنكُم مِّنَ ٱللَّهِ مِن شَىْءٍ\"\"؟\"",
+      "question_en": "What is the lesson or lessons that can be drawn from the directive of Yaqub (Jacob), peace be upon him, to his sons in the Almighty's saying: 'And he said: O my sons, do not enter from one gate, but enter from separate gates, and I cannot avail you against Allah at all'?",
+      "question_ta": "“என் குமாரர்களே! நீங்கள் (பட்டணத்திற்குள்) ஒரே வாசல் வழியாக நுழையாதீர்கள். வெவ்வேறு வாசல்கள் வழியாக நுழையுங்கள், அல்லாஹ்விடமிருந்து (விதிக்கப்பட்ட) எதையும் நான் உங்களை விட்டும் தடுத்துவிட முடியாது” (\"وَقَالَ يَٰبَنِىَّ لَا تَدْخُلُوا۟ مِنۢ بَابٍ وَٰحِدٍ وَٱدْخُلُوا۟ مِنْ أَبْوَٰبٍ مُّتَفَرِّقَةٍ وَمَآ أُغْنِى عَنكُم مِّنَ ٱللَّهِ مِن شَىْءٍ\") என்ற அல்லாஹ்வின் வசனத்தில் யஃகூப் (அலை) அவர்கள் தம் மகன்களுக்கு வழங்கிய வழிகாட்டுதலிலிருந்து பெறக்கூடிய படிப்பினை அல்லது படிப்பினைகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "47"
+      }
+    },
+    {
+      "id": "704",
+      "question_ar": "\"كيف نرد على من يزعم أن انتشار الفساد واستحالة الإصلاح يبرران ترك الدعوة إلى الله، وقد تحقق فيهم قول الله تعالى: \"\"قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا\"\"؟\"",
+      "question_en": "How do we respond to someone who claims that the spread of corruption and the impossibility of reform justify abandoning the call to Allah (Da'wah), and that the word of Allah the Almighty has come true regarding them: 'A group among them said: Why do you advise a people whom Allah is about to destroy or punish with a severe punishment'?",
+      "question_ta": "“எவர்களை அல்லாஹ் அழிக்கவோ அல்லது கடினமான வேதனை செய்யவோ நாடியிருக்கிறானோ, அந்த கூட்டத்தாருக்கு நீங்கள் ஏன் உபதேசம் செய்கிறீர்கள்?” (\"قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا\") என்ற அல்லாஹ்வின் வசனம் தங்களுக்குப் பொருந்தும் எனக் கருதி, ஊழல் பரவுவதும், சீர்திருத்தம் சாத்தியமற்றதுமாகிய நிலை அல்லாஹ்ன்பால் அழைப்பு விடுப்பதை (தஃவாவை) கைவிடுவதை நியாயப்படுத்துகிறது என்று வாதிடுபவர்களுக்கு நாம் எவ்வாறு பதிலளிப்பது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "48"
+      }
+    },
+    {
+      "id": "662",
+      "question_ar": "\"من منظور تربوي إسلامي، ما الأدلة الشرعية التي تحث على تجنب ضرب الوجه\"",
+      "question_en": "From an Islamic educational perspective, what is the Sharia evidence that urges the avoidance of striking the face?",
+      "question_ta": "இஸ்லாமியக் கல்வி நோக்கின் அடிப்படையில், முகத்தில் அடிப்பதைத் தவிர்ப்பதை வலியுறுத்தும் மார்க்க ஆதாரங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "49"
+      }
+    },
+    {
+      "id": "714",
+      "question_ar": "ماذا تعني العبودية لغير الله؟",
+      "question_en": "What does servitude to other than Allah mean?",
+      "question_ta": "அல்லாஹ் அல்லாதவற்றுக்கு அடிமைப்படுதல் (உபூதிய்யா) என்றால் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "50"
+      }
+    },
+    {
+      "id": "748",
+      "question_ar": "ما حكم التصوير بالأشعة فوق البنفسجية لأغراض الكشف الطبي؟",
+      "question_en": "What is the ruling on ultraviolet imaging for the purposes of medical examination?",
+      "question_ta": "மருத்துவப் பரிசோதனை நோக்கங்களுக்காக புறஊதா கதிர்களைப் பயன்படுத்திப் படமெடுப்பதன் மார்க்கச் சட்டம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "51"
+      }
+    },
+    {
+      "id": "725",
+      "question_ar": "\"على من أُطلقت صفة \"\"مجرم\"\" في النصوص الشرعية؟\"",
+      "question_en": "To whom was the attribute of 'criminal' (Mujrim) applied in the Sharia texts?",
+      "question_ta": "மார்க்க ஆதாரங்களில் 'குற்றவாளி' (முஜ்ரிம்) என்ற தன்மை யாருக்கு பயன்படுத்தப்பட்டுள்ளது?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "52"
+      }
+    },
+    {
+      "id": "722",
+      "question_ar": "ما المواضع والأسباب التي ورد فيها التحذير من الغفلة في القرآن الكريم والسنة النبوية؟",
+      "question_en": "In what contexts and for what reasons was the warning against heedlessness (Ghaflah) mentioned in the Holy Quran and the Prophetic Sunnah?",
+      "question_ta": "திருக்குர்ஆன் மற்றும் நபிவழியில் (சுன்னாவில்) அலட்சியம் (கஃப்லா) குறித்து எச்சரிக்கப்பட்டுள்ள இடங்கள் மற்றும் காரணங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "53"
+      }
+    },
+    {
+      "id": "724",
+      "question_ar": "\"في التصور الإسلامي، ما الدليل على أن الثبات هو أحد معايير تحقيق النصر في الحروب؟\"",
+      "question_en": "In the Islamic conception, what is the evidence that steadfastness (Thabat) is one of the criteria for achieving victory in wars?",
+      "question_ta": "இஸ்லாமியக் கண்ணோட்டத்தில், போர்களில் வெற்றியை அடைவதற்கான அளவுகோல்களில் உறுதியும் (ஸபாத்) ஒன்று என்பதற்கான ஆதாரம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "54"
+      }
+    },
+    {
+      "id": "742",
+      "question_ar": "ما أنواع الصبر في الإسلام؟",
+      "question_en": "What are the types of patience (Sabr) in Islam?",
+      "question_ta": "இஸ்லாத்தில் பொறுமையின் (ஸப்ர்) வகைகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "55"
+      }
+    },
+    {
+      "id": "652",
+      "question_ar": "ما حكم التحول الجنسي (تغيير الجنس) في الإسلام عندما يكون الدافع إليه مجرد الرغبة الشخصية أو تحقيق الرفاهية؟",
+      "question_en": "What is the ruling on sex reassignment (gender transition) in Islam when the motive is merely personal desire or seeking luxury?",
+      "question_ta": "சொந்த விருப்பம் அல்லது ஆடம்பர வாழ்க்கைக்காக பாலின மாற்றம் செய்வதன் மார்க்கச் சட்டம் இஸ்லாத்தில் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "56"
+      }
+    },
+    {
+      "id": "614",
+      "question_ar": "ما الأدلة على أن الرسول صلى الله عليه وسلم عمل بمبدأ الشورى؟",
+      "question_en": "What is the evidence that the Messenger (peace be upon him) acted upon the principle of consultation (Shura)?",
+      "question_ta": "நபி (ஸல்) அவர்கள் ஆலோசனை (ஷூரா) செய்யும் கொள்கையின்படி செயல்பட்டார்கள் என்பதற்கான ஆதாரங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "57"
+      }
+    },
+    {
+      "id": "713",
+      "question_ar": "ماذا تعني العبودية لله؟",
+      "question_en": "What does servitude to Allah mean?",
+      "question_ta": "அல்லாஹ்வுக்கு அடிமைப்படுதல் (உபூதிய்யா) என்றால் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "58"
+      }
+    },
+    {
+      "id": "747",
+      "question_ar": "ما الحكمة في عدد ركعات كل صلاة بالتحديد؟",
+      "question_en": "What is the wisdom behind the specific number of units (Rak'ahs) in each prayer?",
+      "question_ta": "ஒவ்வொரு தொழுகையின் ரக்அத்துகளின் குறிப்பிட்ட எண்ணிக்கையில் உள்ள தத்துவம் (ஹிக்மா) என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "59"
+      }
+    },
+    {
+      "id": "657",
+      "question_ar": "\"لست مقتنعًا بالصلاة، فهل يمكنك أن تذكر لي فوائدها أو الحكمة من أدائها؟\"",
+      "question_en": "I am not convinced about prayer (Salah); could you mention to me its benefits or the wisdom behind performing it?",
+      "question_ta": "எனக்குத் தொழுகையில் உடன்பாடில்லை, அதன் பலன்களையோ அல்லது அதை நிறைவேற்றுவதில் உள்ள தத்துவத்தையோ (ஹிக்மாவையோ) என்னிடம் கூற முடியுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "60"
+      }
+    },
+    {
+      "id": "744",
+      "question_ar": "ما الحكمة في إخفاء ليلة القدر في العشر الأواخر من رمضان وعدم التصريح بها بشكل قاطع؟",
+      "question_en": "What is the wisdom in hiding Laylat al-Qadr (the Night of Decree) in the last ten nights of Ramadan and not definitively declaring it?",
+      "question_ta": "ரமலானின் கடைசிப் பத்து நாட்களில் லைலத்துல் கத்ர் இரவை திட்டவட்டமாகக் கூறாமல் மறைத்து வைத்திருப்பதன் தத்துவம் (ஹிக்மா) என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "61"
+      }
+    },
+    {
+      "id": "665",
+      "question_ar": "ما هو حكم زواج المرأة المسلمة من رجل مسيحي؟",
+      "question_en": "What is the ruling on a Muslim woman marrying a Christian man?",
+      "question_ta": "முஸ்லிம் பெண் ஒரு கிறிஸ்தவ ஆணைத் திருமணம் செய்வதன் மார்க்கச் சட்டம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "62"
+      }
+    },
+    {
+      "id": "651",
+      "question_ar": "هل يُعتبر الحوار مع أتباع الديانات الأخرى واجبًا على المسلم في سياق الدعوة إلى الإسلام؟",
+      "question_en": "Is dialogue with followers of other religions considered an obligation upon the Muslim in the context of calling to Islam (Da'wah)?",
+      "question_ta": "இஸ்லாத்தின்பால் அழைப்பு விடுக்கும் (தஃவா) நோக்கில், பிற மதங்களைப் பின்பற்றுபவர்களுடன் உரையாடுவது ஒரு முஸ்லிமுக்குக் கடமையாகக் கருதப்படுமா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "63"
+      }
+    },
+    {
+      "id": "709",
+      "question_ar": "\"أينما هناك مشروع فيه خير، على المؤمن أن يسهم في تطويره وأينما هناك مشروع فيه شر، على المؤمن أن يسعى في منعه. ما الدلائل على ذلك؟\"",
+      "question_en": "Wherever there is a project of goodness, a believer must contribute to its development, and wherever there is a project of evil, a believer must strive to prevent it. What are the proofs for this?",
+      "question_ta": "எங்கெல்லாம் நன்மையான ஒரு திட்டம் இருக்கிறதோ, அதை மேம்படுத்த ஒரு இறைநம்பிக்கையாளர் பங்களிக்க வேண்டும், எங்கெல்லாம் தீமையான திட்டம் இருக்கிறதோ, அதைத் தடுக்க அவர் முயற்சிக்க வேண்டும். இதற்கான ஆதாரங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "64"
+      }
+    },
+    {
+      "id": "737",
+      "question_ar": "ما هو الإتقان؟",
+      "question_en": "What is perfection/mastery (Itqan)?",
+      "question_ta": "எடுத்த காரியத்தை நேர்த்தியாகச் செய்தல் (இத்கான்) என்றால் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "65"
+      }
+    },
+    {
+      "id": "720",
+      "question_ar": "ما العوامل التي تُحبط العمل الصالح وتحول دون قبوله في الآخرة؟",
+      "question_en": "What are the factors that nullify righteous deeds and prevent their acceptance in the Hereafter?",
+      "question_ta": "நற்செயல்களை வீணாக்கி, மறுமையில் அவை ஏற்றுக்கொள்ளப்படுவதைத் தடுக்கும் காரணிகள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "66"
+      }
+    },
+    {
+      "id": "738",
+      "question_ar": "كم مرة يُعاقب المنافق في الدنيا؟",
+      "question_en": "How many times is a hypocrite (Munafiq) punished in this world?",
+      "question_ta": "நயவஞ்சகன் (முனாஃபிக்) இவ்வுலகில் எத்தனை முறை தண்டிக்கப்படுகிறான்?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "67"
+      }
+    },
+    {
+      "id": "711",
+      "question_ar": "ما الدليل على أن الشك وسيلة لصناعة اليقين والمعرفة؟",
+      "question_en": "What is the evidence that doubt is a means to produce certainty (Yaqeen) and knowledge?",
+      "question_ta": "சந்தேகம் என்பது உறுதியையும் (யகீன்) அறிவையும் உருவாக்குவதற்கான ஒரு வழிமுறை என்பதற்கான ஆதாரம் என்ன?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "68"
+      }
+    },
+    {
+      "id": "670",
+      "question_ar": "ما النصوص الشرعية التي تتحدث عن ظاهرة التقاء الماء العذب بالماء المالح دون اختلاطهما؟",
+      "question_en": "What are the Sharia texts that speak about the phenomenon of fresh water and salt water meeting without mixing?",
+      "question_ta": "சுத்தமான நீரும் உப்பு நீரும் ஒன்றோடொன்று கலக்காமல் சந்திக்கும் நிகழ்வு பற்றிப் பேசும் மார்க்க ஆதாரங்கள் யாவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "69"
+      }
+    },
+    {
+      "id": "700",
+      "question_ar": "كيف يرتبط إخلاص العمل لله مع ثواب وأجر ذلك العمل في الآخرة؟",
+      "question_en": "How is sincerity of deed to Allah connected with the reward and recompense of that deed in the Hereafter?",
+      "question_ta": "இறைவனுக்காகச் செயலைத் தூய்மையாக்குவதும் (இக்லாஸ்), மறுமையில் அச்செயலுக்கான நற்கூலியும் எவ்வாறு தொடர்புடையவை?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "70"
+      }
+    },
+    {
+      "id": "743",
+      "question_ar": "هل ذُكر التصفيق في القرآن أو السنة النبوية؟",
+      "question_en": "Was clapping mentioned in the Quran or the Prophetic Sunnah?",
+      "question_ta": "திருக்குர்ஆனிலோ அல்லது நபிவழியிலோ (சுன்னாவிலோ) கைகதட்டுதல் பற்றிக் குறிப்பிடப்பட்டுள்ளதா?",
+      "answer": "",
+      "citation": [],
+      "split": "test",
+      "is_zero_answer": false,
+      "metadata": {
+        "dataset": "Quran-Hadith-QA-2025",
+        "source_repo": "https://gitlab.com/bigirqu/quran-hadith-qa-2025",
+        "source_file": "QH-QA-25_Subtask2_ayatec_v1.3_test.tsv",
+        "source_row": "71"
+      }
+    }
+  ]
+}
